@@ -243,6 +243,7 @@ func _build_checkpoints() -> void:
 
 func _build_hud() -> void:
 	hud_layer = CanvasLayer.new()
+	hud_layer.process_mode = Node.PROCESS_MODE_ALWAYS
 	add_child(hud_layer)
 	var root := Control.new()
 	root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
