@@ -72,3 +72,5 @@ jobs:
           path: build/FPV-Drone-Simulator.apk
           if-no-files-found: error
           retention-days: 14
+
+# Uses the Android SDK preinstalled on GitHub-hosted Ubuntu runners.
